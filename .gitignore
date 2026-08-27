@@ -1,0 +1,48 @@
+# --- Data directories -------------------------------------------------
+# Inventory extracts and everything derived from them contain operational
+# MSF data. They are NEVER committed; only the .gitkeep placeholders are,
+# so a fresh clone still has the folder structure.
+input/*
+output/*
+reports/*
+!input/.gitkeep
+!output/.gitkeep
+!reports/.gitkeep
+
+# --- Spreadsheet and tabular data (any location) ----------------------
+*.xlsx
+*.xls
+*.csv
+
+# --- Secrets and credentials ------------------------------------------
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*token*
+*secret*
+*credential*
+credentials.json
+service-account*.json
+
+# --- Environment ------------------------------------------------------
+.venv/
+venv/
+
+# --- Python -----------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Editors / OS / temp ----------------------------------------------
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.bak

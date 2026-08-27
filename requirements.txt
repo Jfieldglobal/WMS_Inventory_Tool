@@ -1,0 +1,10 @@
+# MSF WMS inventory analysis — direct dependencies.
+# Pinned to the versions installed in .venv on 2026-08-26 (Python 3.13.14).
+# Install with:  .venv\Scripts\python.exe -m pip install -r requirements.txt
+
+pandas==3.0.5          # tabular analysis
+openpyxl==3.1.5        # read .xlsx
+xlsxwriter==3.2.9      # write formatted .xlsx
+duckdb==1.5.5          # SQL over files, larger-than-memory joins
+frictionless==5.19.0   # data schema definition + validation
+plotly==7.0.0          # interactive charts for reports
